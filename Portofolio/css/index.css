@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+
+.font-1 {
+  font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+
+.font-2 {
+  font-family: "Sansation", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.font-3 {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+}
+
+body {
+  background-color: rgb(230, 236, 236);
+  background: linear-gradient(to left, rgb(179, 192, 192), rgb(230, 228, 226));
+}
+
+header {
+  background-color: rgb(179, 192, 192);
+  padding: 15px;
+  text-align: center;
+}
+
+.mini-logo {
+  width: 100px;
+  border-radius:10px;
+  box-shadow: 10px 10px 15px rgb(155, 151, 151);
+}
+
+header h1 {
+    padding-top: 5px;
+}
+
+main h2, main h3 {
+    padding: 10px;
+    text-align: center;
+}
+
+section{
+    margin-top: 50px;
+}
+
+.section-background-0 {
+    background: rgba(255, 255, 255, 0.5);
+    background: linear-gradient(to bottom, rgba(195, 208, 208, 0), rgb(192, 209, 208), rgba(255, 255, 255, 0));
+}
+
+.section-background-1 {
+    background: rgba(203, 218, 219, 0.5);
+    background: linear-gradient(to bottom, rgba(195, 208, 208, 0), rgb(192, 209, 208), rgba(255, 255, 255, 0));
+}
+
+.text-about{
+    width: 75%;
+    text-align:  justify;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 10px;
+}
+
+.card {
+  width: 100%;
+  background-color: rgba(225, 233, 231, 0.628);
+  border-style: none;
+}
+
+.card-img {
+  width: 400px;
+}
