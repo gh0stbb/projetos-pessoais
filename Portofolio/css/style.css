@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+  background: linear-gradient(to left, rgb(179, 192, 192), rgb(230, 228, 226));
+  color: #16181d;
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1050px, 92%);
+  margin: 0 auto;
+}
+
+/* Cabeçalho e navegação */
+.navbar {
+  background-color: rgba(179, 192, 192, 0.9);
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #16181d;
+  font-weight: 700;
+}
+
+.logo,
+.mini-logo {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 18px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #16181d;
+  font-weight: 500;
+}
+
+/* Hero e secções */
+.hero {
+  padding: 56px 0 36px;
+}
+
+.hero h1 {
+  font-family: "Sansation", sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin: 10px 0;
+}
+
+.section {
+  padding: 40px 0;
+}
+
+.about-box {
+  background-color: rgba(255, 255, 255, 0.55);
+  padding: 24px;
+  border-radius: 14px;
+}
+
+.about-box p + p {
+  margin-top: 12px;
+}
+
+/* Grelha e cartões com imagens controladas */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: rgba(225, 233, 231, 0.75);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img {
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.tags span {
+  font-size: 0.85rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: rgba(22, 24, 29, 0.1);
+}
+
+.footer {
+  padding: 28px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
